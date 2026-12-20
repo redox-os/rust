@@ -249,7 +249,7 @@ checksum = "c08606f8c3cbf4ce6ec8e28fb0014a2c086708fe954eaa885384a6165172e7e8"
 [[package]]
 name = "backtrace"
 version = "0.3.76"
-source = "git+https://gitlab.redox-os.org/redox-os/backtrace-rs?branch=redox-0.3.76#927a8ed633e8d5e63ec760ddd6cc2ea08d11eeca"
+source = "git+https://gitlab.redox-os.org/redox-os/backtrace-rs?branch=redox-0.3.76#bdf4181d1b0a8dbc7a4cc7adb8e5e0ee0bc46c97"
 dependencies = [
  "addr2line",
  "cfg-if",
@@ -2213,8 +2213,9 @@ checksum = "9fa0e2a1fcbe2f6be6c42e342259976206b383122fc152e872795338b5a3f3a7"
 
 [[package]]
 name = "libc"
-version = "0.2.186"
-source = "git+https://gitlab.redox-os.org/redox-os/liblibc?branch=redox-0.2.186#0a561a02548000dddc1d9da5d0979046e60e402d"
+version = "0.2.192"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "8cccbe505377e09edd634cc071be482879f2a2c6e8503a71693da34dba924308"
 
 [[package]]
 name = "libffi"
